@@ -1,0 +1,45 @@
+name: Protectly
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  flutter_secure_storage: ^10.0.0
+  geocoding: ^3.0.0
+  geolocator: ^10.1.0
+  cupertino_icons: ^1.0.8
+  image_picker: ^0.8.7+5
+  flutter_map: ^6.0.0
+  latlong2: ^0.9.0
+  url_launcher: ^6.2.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/protectly.png
+
+# ---------------------------
+# Add this at the bottom (top-level, not under flutter:)
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/protectly.png"
+
+
