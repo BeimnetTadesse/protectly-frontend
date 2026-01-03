@@ -4,8 +4,6 @@
 
 Protectly is a mobile safety application designed to enhance personal and community safety. The Flutter frontend provides a seamless interface for reporting incidents, receiving real-time alerts, navigating safe routes, sharing live locations, and sending one-tap emergency help signals.
 
-This repository contains the **Flutter frontend** of Protectly, developed as part of a final-year project at **Addis Ababa Science and Technology University**.
-
 ---
 
 ## Table of Contents
@@ -75,7 +73,7 @@ Protectly empowers individuals and communities to stay safe by providing real-ti
 
 ### 7. Community Engagement
 
-* Safety tips and awareness content from verified sources
+* Safety tips and awareness content
 
 ### 8. Privacy & Security
 
@@ -137,6 +135,7 @@ Protectly Frontend (Flutter)
 │       ├── profile_page.dart
 │       ├── register_page.dart
 │       ├── report_page.dart
+│       ├── reset_password_page.dart
 │       ├── sos_page.dart
 │       ├── splash_page.dart
 │       └── tips_page.dart
@@ -188,7 +187,7 @@ This is a student project for academic purposes. Contributions are welcome for:
 
 * Bug fixes
 * UI improvements
-* Feature extensions (e.g., push notifications, real-time updates)
+* Feature extensions (e.g., push notifications alert)
 
 Please submit a pull request or raise an issue for discussion.
 
